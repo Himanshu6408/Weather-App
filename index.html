@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weather App</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="shortcut icon" href="/assest//weather-icon.png" type="image/x-icon">
+  </head>
+  <body>
+    <!-- card section -->
+    <div class="card">
+      <!-- search section -->
+      <div class="search">
+        <input type="text" placeholder="Enter the City " spellcheck="false" />
+        <button class="btn"><img src="./assest//search.png" alt="" /></button>
+      </div>
+      <!-- error -->
+      <div class="error">
+        <p>Invalid City Name</p>
+
+      </div>
+      <!-- weather -->
+       <div class="weather">
+        <img class="weather-icon" src="./assest/weather-icon.png" alt="">
+        <h1 class="temp">22°c</h1>
+        <h2 class="city">New York</h2>
+        <div class="details">
+          <div class="col">
+            <img src="./assest/humidity-icon.png" alt="">
+            <div>
+              <p class="humidity">50%</p>
+              <p>Humidity</p>
+            </div>
+            <div class="col">
+            <img src="./assest/wind-icon.png" alt="">
+            <div>
+              <p class="wind">15 km/h</p>
+              <p>wind Speed</p>
+            </div>
+          </div>
+        </div>
+       </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>

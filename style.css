@@ -1,0 +1,123 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body */
+body {
+  background-color: #222;
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+}
+
+/* Card */
+.card {
+  background: linear-gradient(135deg, #00feba, #5b548a);
+  width: 90%;
+  max-width: 320px; /* slightly smaller for compactness */
+  padding: 1.5rem; /* reduced padding */
+  border-radius: 15px; /* slightly smaller radius */
+  color: #fff;
+  margin-top: 10rem; /* reduce top margin */
+  text-align: center;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.3); /* softer shadow */
+}
+
+/* Search container */
+.search {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1rem; /* reduce spacing */
+}
+
+/* Search input */
+.search input {
+  flex: 1;
+  padding: 0.6rem 1rem; /* smaller padding */
+  border: none;
+  border-radius: 25px; /* smaller radius */
+  font-size: 0.95rem; /* smaller font */
+  outline: none;
+}
+
+/* Search button */
+.btn {
+  margin-left: 0.5rem;
+  border: none;
+  border-radius: 50%;
+  background-color: #ebfffc;
+  width: 2.5rem; /* smaller button */
+  height: 2.5rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Button icon */
+.btn img {
+  width: 1rem;
+  height: 1rem;
+}
+
+/* Weather section */
+.weather {
+  display: none; /* hidden initially */
+  margin-top: 0.8rem; /* reduced margin */
+}
+
+/* Weather icon */
+.weather img {
+  width: 100px; /* smaller icon */
+  height: 100px;
+  margin-bottom: 0.8rem;
+}
+
+/* Temperature */
+.weather .temp {
+  font-size: 1.6rem; /* smaller font */
+  margin-bottom: 0.5rem;
+}
+
+/* Details section */
+.details {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 0.8rem; /* reduced spacing */
+}
+
+/* Each detail column */
+.details .col {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-size: 0.85rem; /* smaller font */
+}
+
+/* Column icon */
+.details .col img {
+  width: 35px; /* smaller icon */
+  height: 35px;
+  margin-bottom: 0.3rem;
+}
+
+/* Error message */
+.error {
+  text-align: center;
+  margin-right: 1vw;
+  font-size: 1rem; /* smaller font */
+  display: none;
+}
+
+/* media queries */
+@media (max-width: 480px) {
+  .card {
+    margin-top: 30vw;
+  }
+}
